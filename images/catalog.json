@@ -6,13 +6,13 @@
       "id": "img_alpine324",
       "name": "Alpine 3.24",
       "ref": "ghcr.io/yinyue123/hqnode:alpine-3.24",
-      "digest": "sha256:b9704c24e55cf04c43413e274b0a396eef7ef5aa269ac0345e4fb3f1cd28ddb2",
+      "digest": "sha256:89d850f72dfb015b1c07456a135507541ae6cab6933b42d25fce1e7ff1b691dc",
       "arch": [
         "amd64",
         "arm64"
       ],
-      "size_bytes": 13025519,
-      "built_at": "2026-11-16T12:17:43Z",
+      "size_bytes": 13025482,
+      "built_at": "2026-11-23T13:54:26Z",
       "blurb": "The default: OpenRC instead of systemd, a few MB of RAM at idle. Not glibc — some prebuilt binaries will not run.",
       "kind": "builtin",
       "status": "ready",
@@ -22,13 +22,13 @@
       "id": "img_alpine323",
       "name": "Alpine 3.23",
       "ref": "ghcr.io/yinyue123/hqnode:alpine-3.23",
-      "digest": "sha256:4d247ce3b9faa59af6ee1083de6ba272a9a6a2a87a730731ef68ba78a43521c1",
+      "digest": "sha256:3a998314be0034e80fdd607dd091ca3a38e2f3ef37c6e3b30e024a95c549cb3e",
       "arch": [
         "amd64",
         "arm64"
       ],
-      "size_bytes": 13128232,
-      "built_at": "2026-11-16T12:17:44Z",
+      "size_bytes": 13128207,
+      "built_at": "2026-11-23T13:54:28Z",
       "blurb": "The previous Alpine, supported into 2027.",
       "kind": "builtin",
       "status": "ready"
@@ -37,13 +37,13 @@
       "id": "img_debian13",
       "name": "Debian 13",
       "ref": "ghcr.io/yinyue123/hqnode:debian-13",
-      "digest": "sha256:1945fba75f68bea5a000b086ba04d4279a4dd86b7649206735f822a2d9bd49c7",
+      "digest": "sha256:bb3a95baab54047b2228220e376b8fd872c5529593281abcf6b76ceb247dd118",
       "arch": [
         "amd64",
         "arm64"
       ],
-      "size_bytes": 49454500,
-      "built_at": "2026-11-16T12:17:45Z",
+      "size_bytes": 52422860,
+      "built_at": "2026-11-23T13:54:30Z",
       "blurb": "Trixie. glibc and systemd — the least surprising thing to run when Alpine's musl breaks something.",
       "kind": "builtin",
       "status": "ready"
@@ -52,13 +52,13 @@
       "id": "img_debian12",
       "name": "Debian 12",
       "ref": "ghcr.io/yinyue123/hqnode:debian-12",
-      "digest": "sha256:9a8618977d26beb62eea717dfee9092f325911a548141434b0629e71e351c820",
+      "digest": "sha256:816e606ffee4cf85b6a9ca90ba4aa5a53c86b46ad893c9c138685fed6d240e88",
       "arch": [
         "amd64",
         "arm64"
       ],
-      "size_bytes": 47371795,
-      "built_at": "2026-11-16T12:17:46Z",
+      "size_bytes": 47371807,
+      "built_at": "2026-11-23T13:54:32Z",
       "blurb": "Bookworm. The safe choice for anything that expects an older toolchain.",
       "kind": "builtin",
       "status": "ready"
@@ -73,7 +73,7 @@
         "arm64"
       ],
       "size_bytes": 45603881,
-      "built_at": "2026-11-16T12:17:47Z",
+      "built_at": "2026-11-23T13:54:33Z",
       "blurb": "Bullseye. LTS ends in 2026 — pick 12 unless something needs this one.",
       "kind": "builtin",
       "status": "ready"
@@ -82,13 +82,13 @@
       "id": "img_ubuntu2604",
       "name": "Ubuntu 26.04 LTS",
       "ref": "ghcr.io/yinyue123/hqnode:ubuntu-26.04",
-      "digest": "sha256:01fe8f64287ea5fa5a00adbbf5ace4635ba196141399ca947705d568bad0bc14",
+      "digest": "sha256:6923b70297dfe472768eaab14bf6cc17d2db268a3a044be931a294fd9ace4d3c",
       "arch": [
         "amd64",
         "arm64"
       ],
-      "size_bytes": 61524442,
-      "built_at": "2026-11-16T12:17:48Z",
+      "size_bytes": 61524502,
+      "built_at": "2026-11-23T13:54:35Z",
       "blurb": "The current LTS.",
       "kind": "builtin",
       "status": "ready"
@@ -97,13 +97,13 @@
       "id": "img_ubuntu2404",
       "name": "Ubuntu 24.04 LTS",
       "ref": "ghcr.io/yinyue123/hqnode:ubuntu-24.04",
-      "digest": "sha256:2e033c0ad8fe29ca049a6486e4e10f9d566be7e6ed89ea28e8f55a1f3e88c8f8",
+      "digest": "sha256:5a524ea8a809b1997abc0fd7bae4ca1dd4545af430f94e79e9490066f8bcbdd8",
       "arch": [
         "amd64",
         "arm64"
       ],
-      "size_bytes": 46539750,
-      "built_at": "2026-11-16T12:17:49Z",
+      "size_bytes": 47216626,
+      "built_at": "2026-11-23T13:54:37Z",
       "blurb": "Noble. Still the most widely documented Ubuntu.",
       "kind": "builtin",
       "status": "ready"
@@ -112,13 +112,13 @@
       "id": "img_ubuntu2204",
       "name": "Ubuntu 22.04 LTS",
       "ref": "ghcr.io/yinyue123/hqnode:ubuntu-22.04",
-      "digest": "sha256:370acf0568a66bf855801445f7cabf728c040d0079b2f19dd044decb66f9c5dc",
+      "digest": "sha256:cd6eccbe95520407aabb014b1e7460e73c8728607b175c2cc8cf67c6a3b5e448",
       "arch": [
         "amd64",
         "arm64"
       ],
-      "size_bytes": 45085446,
-      "built_at": "2026-11-16T12:17:51Z",
+      "size_bytes": 45086699,
+      "built_at": "2026-11-23T13:54:39Z",
       "blurb": "Jammy.",
       "kind": "builtin",
       "status": "ready"
@@ -127,13 +127,13 @@
       "id": "img_ubuntu2004",
       "name": "Ubuntu 20.04 LTS",
       "ref": "ghcr.io/yinyue123/hqnode:ubuntu-20.04",
-      "digest": "sha256:d8a36edb91cd52249b6d6b3f925f891bd72c7869c39a10abd36189f8825a73a1",
+      "digest": "sha256:88bdf73ec90d4d02d5b4574be736d60d0c5c63fee3e27b85fd4d0cc3f1c20f10",
       "arch": [
         "amd64",
         "arm64"
       ],
-      "size_bytes": 46200180,
-      "built_at": "2026-11-16T12:17:52Z",
+      "size_bytes": 46200150,
+      "built_at": "2026-11-23T13:54:41Z",
       "blurb": "Focal. In extended maintenance.",
       "kind": "builtin",
       "status": "ready"
@@ -142,12 +142,12 @@
       "id": "img_ubuntu1804",
       "name": "Ubuntu 18.04",
       "ref": "ghcr.io/yinyue123/hqnode:ubuntu-18.04",
-      "digest": "sha256:b51413b6037cb687b5b5b716e7d301bf80476717e08bbd8fa4129dfe8a520784",
+      "digest": "sha256:b43c94ec42a27f814c3ea5b54c7beb3bb4be0e01580eb5dc9483945636f2927d",
       "arch": [
         "amd64"
       ],
-      "size_bytes": 42806922,
-      "built_at": "2026-11-16T12:17:52Z",
+      "size_bytes": 42806720,
+      "built_at": "2026-11-23T13:54:42Z",
       "blurb": "Bionic. End of life — no security updates. For old software that will not move.",
       "kind": "builtin",
       "status": "ready"
@@ -156,12 +156,12 @@
       "id": "img_ubuntu1604",
       "name": "Ubuntu 16.04",
       "ref": "ghcr.io/yinyue123/hqnode:ubuntu-16.04",
-      "digest": "sha256:c30e78ff5b74c8f92a62f9692da1312a798514a7d622f3868dcf9336f3daa0e6",
+      "digest": "sha256:538b52ec844d90b7dcf6683a0fbe4288e8b9becf839271f38341a50b7cf13167",
       "arch": [
         "amd64"
       ],
-      "size_bytes": 58999044,
-      "built_at": "2026-11-16T12:17:53Z",
+      "size_bytes": 58999127,
+      "built_at": "2026-11-23T13:54:43Z",
       "blurb": "Xenial. End of life — no security updates. For old software that will not move.",
       "kind": "builtin",
       "status": "ready"
@@ -170,13 +170,13 @@
       "id": "img_alma10",
       "name": "AlmaLinux 10",
       "ref": "ghcr.io/yinyue123/hqnode:almalinux-10",
-      "digest": "sha256:fbe8129cda4a98ad120b5232636b634c9e7e7214005940971e74014b3187cfa6",
+      "digest": "sha256:e29f6fb5b1f5e4047fff1bcb38345ac58d99b6209ab7d183408804090ee0c01c",
       "arch": [
         "amd64",
         "arm64"
       ],
-      "size_bytes": 88807102,
-      "built_at": "2026-11-16T12:17:54Z",
+      "size_bytes": 88472234,
+      "built_at": "2026-11-23T13:54:45Z",
       "blurb": "RHEL 10 rebuild. Needs a host CPU from about 2015 or later (x86-64-v3).",
       "kind": "builtin",
       "status": "ready"
@@ -185,13 +185,13 @@
       "id": "img_alma9",
       "name": "AlmaLinux 9",
       "ref": "ghcr.io/yinyue123/hqnode:almalinux-9",
-      "digest": "sha256:31337ad69284b17593e6cb38e8ae2e05da47e59a22560334ecfda42253b87d09",
+      "digest": "sha256:ef96c4ed5f56ded710af8340e457ccd1b75ae5535756bfde2b9ed9d404669536",
       "arch": [
         "amd64",
         "arm64"
       ],
-      "size_bytes": 83079850,
-      "built_at": "2026-11-16T12:17:55Z",
+      "size_bytes": 88534953,
+      "built_at": "2026-11-23T13:54:47Z",
       "blurb": "RHEL 9 rebuild. The usual choice for anything that expects RHEL.",
       "kind": "builtin",
       "status": "ready"
@@ -200,13 +200,13 @@
       "id": "img_alma8",
       "name": "AlmaLinux 8",
       "ref": "ghcr.io/yinyue123/hqnode:almalinux-8",
-      "digest": "sha256:b5c0f384942e3d9a26848ea499bb40e85374bc77cce64691fb0d10ca6592ef4f",
+      "digest": "sha256:5d2f1706f4b874129a0b2ff3eac9f701bd2fdedf47562d47184205034da76cd6",
       "arch": [
         "amd64",
         "arm64"
       ],
-      "size_bytes": 84499129,
-      "built_at": "2026-11-16T12:17:57Z",
+      "size_bytes": 83828988,
+      "built_at": "2026-11-23T13:54:48Z",
       "blurb": "RHEL 8 rebuild.",
       "kind": "builtin",
       "status": "ready"
@@ -215,13 +215,13 @@
       "id": "img_rocky9",
       "name": "Rocky Linux 9",
       "ref": "ghcr.io/yinyue123/hqnode:rocky-9",
-      "digest": "sha256:26d5cd0d25d6ab7ac3df93c6babe4a95207764c3395f92108ed4f907a0067b6b",
+      "digest": "sha256:daa07780cbff025049ddab0399d3e61aa3e9455a8b5dc9d23d368bc46f4fa6e5",
       "arch": [
         "amd64",
         "arm64"
       ],
-      "size_bytes": 104579098,
-      "built_at": "2026-11-16T12:17:58Z",
+      "size_bytes": 83301798,
+      "built_at": "2026-11-23T13:54:50Z",
       "blurb": "The other RHEL 9 rebuild. Same packages, different governance.",
       "kind": "builtin",
       "status": "ready"
@@ -230,13 +230,13 @@
       "id": "img_rocky8",
       "name": "Rocky Linux 8",
       "ref": "ghcr.io/yinyue123/hqnode:rocky-8",
-      "digest": "sha256:4eaa125c90de467d8fe05e26257abc185ac6cbe1a0ef4d15e49bcb8e5c9fe9b4",
+      "digest": "sha256:f64f10a173c1a765deb06c049f13b5b6036233c47bdb5f9d4983ff2d4f6750b6",
       "arch": [
         "amd64",
         "arm64"
       ],
-      "size_bytes": 99145633,
-      "built_at": "2026-11-16T12:17:59Z",
+      "size_bytes": 99145525,
+      "built_at": "2026-11-23T13:54:52Z",
       "blurb": "RHEL 8 rebuild.",
       "kind": "builtin",
       "status": "ready"
@@ -245,13 +245,13 @@
       "id": "img_centos10",
       "name": "CentOS Stream 10",
       "ref": "ghcr.io/yinyue123/hqnode:centos-10",
-      "digest": "sha256:71e8190121d3e91452b88c47bf3f3f03d65ccdedf9e6ede9ee94cb7eef6a7d7b",
+      "digest": "sha256:41f74de65cbdab4016c7fc62bb0e519b57468aaf92d963b161e302f7565c9f7a",
       "arch": [
         "amd64",
         "arm64"
       ],
-      "size_bytes": 88645175,
-      "built_at": "2026-11-16T12:18:00Z",
+      "size_bytes": 88637859,
+      "built_at": "2026-11-23T13:54:54Z",
       "blurb": "Upstream of RHEL 10, not a rebuild of it. Needs an x86-64-v3 CPU.",
       "kind": "builtin",
       "status": "ready"
@@ -260,13 +260,13 @@
       "id": "img_centos9",
       "name": "CentOS Stream 9",
       "ref": "ghcr.io/yinyue123/hqnode:centos-9",
-      "digest": "sha256:6933c158b98a24fe025492ce0e1b0658bebc5157ef350def062a36b9a46d27ed",
+      "digest": "sha256:204c01a4538a7ce6ef21c5b6f138bcd29f1a78869f743c14ae46f2e8ba89d70b",
       "arch": [
         "amd64",
         "arm64"
       ],
-      "size_bytes": 83704032,
-      "built_at": "2026-11-16T12:18:01Z",
+      "size_bytes": 83662615,
+      "built_at": "2026-11-23T13:54:55Z",
       "blurb": "Upstream of RHEL 9 — newer packages, and they move.",
       "kind": "builtin",
       "status": "ready"
@@ -275,12 +275,12 @@
       "id": "img_centos7",
       "name": "CentOS 7",
       "ref": "ghcr.io/yinyue123/hqnode:centos-7",
-      "digest": "sha256:4643ac03ba3b26ff81c6d5d1028b73780ba05adf519f631801a219efdbfd675b",
+      "digest": "sha256:caa3a4fbc7d8021cb02bf2aee18bbcf682312dc6c741e76f94c8053c693d7e1a",
       "arch": [
         "amd64"
       ],
-      "size_bytes": 103020770,
-      "built_at": "2026-11-16T12:18:02Z",
+      "size_bytes": 103020815,
+      "built_at": "2026-11-23T13:54:57Z",
       "blurb": "Retired. Its mirrors are gone and nothing in it is patched again; the image builds from vault.",
       "kind": "builtin",
       "status": "ready"
@@ -289,13 +289,13 @@
       "id": "img_fedora43",
       "name": "Fedora 43",
       "ref": "ghcr.io/yinyue123/hqnode:fedora-43",
-      "digest": "sha256:85fa97414aaecfb1940aa13df8902969e6253ce186155f2a151c51e5ca7712f3",
+      "digest": "sha256:65e26a591fee209ed5702d402ef0ddd412f18299cc524ab42a3f7a9a20dd0a9a",
       "arch": [
         "amd64",
         "arm64"
       ],
-      "size_bytes": 115394486,
-      "built_at": "2026-11-16T12:18:05Z",
+      "size_bytes": 115387732,
+      "built_at": "2026-11-23T13:54:58Z",
       "blurb": "Current packages, short life. Good for building, poor for leaving alone.",
       "kind": "builtin",
       "status": "ready"
